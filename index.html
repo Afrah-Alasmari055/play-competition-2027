@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>مسابقة التعلّم عبر اللعب ٢٠٢٦ – ٢٠٢٧ | رحلة التاريخ الزمنية</title>
+<link href="style.css?v=20261214b" rel="stylesheet"/>
+</head>
+<body>
+<!-- ══════════ NAV ══════════ -->
+<nav aria-label="القائمة الرئيسية">
+<div class="nav-inner">
+<a aria-label="الصفحة الرئيسية" class="nav-brand" href="#top">
+<div class="nav-logo">🎮</div>
+<span class="nav-title">رحلة التاريخ الزمنية</span>
+</a>
+<ul class="nav-links" role="list">
+<li><a href="#plan">خطة المسابقة</a></li>
+<li><a href="#timeline">المراحل</a></li>
+<li><a href="#game">اللعبة</a></li>
+<li><a href="#team">الفريق</a></li>
+<li><a href="#prizes">التسليم</a></li>
+</ul>
+<button aria-label="تبديل الوضع" class="theme-toggle" id="themeToggle">🌙</button>
+</div>
+</nav>
+<div class="page">
+<!-- ══════════ HERO ══════════ -->
+<header class="hero" id="top">
+<div class="hero-badge">✨ مشروع مدرسي للتعلّم عبر اللعب ٢٠٢٦ – ٢٠٢٧</div>
+<h1>رحلة التاريخ الزمنية</h1>
+<p class="hero-sub">تجربة تعليمية تفاعلية تأخذ الطالبات في رحلة عبر الحضارات والأحداث التاريخية بأسلوب لعبة مشوّقة</p>
+<div class="hero-chips">
+<span class="chip">🏫 الابتدائية الثانية بالقاعدة الجوية</span>
+<span class="chip">👩‍💼 المديرة: سميرة نشاء العصيمي</span>
+<span class="chip">🌟 مشرفة المشروع: بركية الميموني</span>
+<span class="chip">🏫 وزارة التعليم</span>
+<span class="chip">🎮 مجموعة Savvy Games</span>
+<span class="chip">👥 مشروع تعاوني</span>
+<span class="chip">📚 مادة التاريخ</span>
+<span class="chip">📖 الصف الرابع → السادس</span>
+<span class="chip">رائدة النشاط: أفراح الأسمري</span><span class="chip">إدارة تعليم الطائف</span></div>
+<div class="hero-ctas">
+<a class="btn btn-primary" href="#game">🎮 ابدئي المغامرة الآن</a>
+<a class="btn btn-ghost" href="#plan">📋 عرض خطة المسابقة</a>
+</div>
+</header>
+<!-- ══════════ STATS ══════════ -->
+<div aria-label="أرقام سريعة" class="stats-bar reveal" role="region">
+<div class="stat-item"><div class="stat-num">٤</div><div class="stat-label">بوابات تاريخية</div></div>
+<div aria-hidden="true" class="stat-divider"></div>
+<div class="stat-item"><div class="stat-num">١٦</div><div class="stat-label">تحديًا تفاعليًا</div></div>
+<div aria-hidden="true" class="stat-divider"></div>
+<div class="stat-item"><div class="stat-num">٤</div><div class="stat-label">ألغاز ترتيب</div></div>
+<div aria-hidden="true" class="stat-divider"></div>
+<div class="stat-item"><div class="stat-num">٤</div><div class="stat-label">مفاتيح زمنية</div></div>
+<div aria-hidden="true" class="stat-divider"></div>
+<div class="stat-item"><div class="stat-num">١٦٠</div><div class="stat-label">أقصى نقاط الجولة</div></div>
+</div>
+<section aria-labelledby="game-title" class="section reveal" id="game">
+<div class="section-head"><div aria-hidden="true" class="section-icon ic-pink">🎮</div><h2 class="section-title" id="game-title">ابدئي رحلة الزمن</h2></div>
+<div class="mission-intro card"><div><span class="badge badge-purple">النسخة المطورة</span><h3>مهمة إنقاذ أرشيف الزمن</h3><p>تبعثرت مفاتيح الأرشيف بين أربع بوابات. اكتشفي الأدلة، رتبي الأحداث، واجمعي النقاط لإصلاح الأرشيف.</p></div><div class="mission-metrics"><span>٤ بوابات</span><span>١٦ تحديًا</span><span>١٦٠ نقطة</span></div></div>
+<iframe class="game-frame" id="gameFrame" srcdoc="&lt;!DOCTYPE html&gt;
+&lt;html dir=&quot;rtl&quot; lang=&quot;ar&quot;&gt;&lt;meta charset=&quot;utf-8&quot;/&gt;&lt;meta content=&quot;width=device-width,initial-scale=1&quot; name=&quot;viewport&quot;/&gt;&lt;title&gt;رحلة التاريخ الزمنية | محققة الأرشيف&lt;/title&gt;&lt;style&gt;*{box-sizing:border-box}body{margin:0;background:#101c30;color:#f7ecd8;font:17px Tahoma,Arial;line-height:1.7}main{max-width:900px;margin:auto;padding:24px}section{background:#1c3045;border:1px solid #35495d;border-radius:20px;padding:20px;margin:16px 0}h1,h2,p{margin:8px 0}h1{font-size:clamp(26px,5vw,40px)}small{color:#c7d8e5}button{font:inherit;cursor:pointer;border:1px solid #e6c280;background:#e6c280;color:#142538;border-radius:12px;padding:12px 16px;min-height:44px}button:disabled{opacity:.65;cursor:default}button:focus-visible{outline:3px solid white;outline-offset:3px}[hidden]{display:none!important}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.evidence{background:#253c50;color:#fff;border-color:#64849b;display:flex;flex-direction:column;align-items:center;text-align:center;gap:7px}.evidence svg{width:100%;max-width:130px;height:95px}.guide{display:flex;gap:16px;align-items:center}.guide svg{width:100px;flex-shrink:0}.map{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.gate{border:1px solid #607487;border-radius:12px;padding:10px;text-align:center;font-size:13px}.gate.done{background:#245849;border-color:#8bc49a}.gate.active{outline:2px solid #e6c280}.gate span{display:block;font-size:28px}.stack{display:flex;flex-wrap:wrap;gap:8px}.selected{padding:12px;min-height:55px;background:#101c30;border-radius:10px;margin:10px 0}.status{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}progress{width:100%;accent-color:#e6c280}.feedback{min-height:45px;color:#f9dc9e}.ok{outline:3px solid #8bc49a}.bad{outline:3px solid #ed9b8f}.sub{background:#253c50;color:white;border-color:#64849b}@media(max-width:520px){main{padding:12px}section{padding:14px}.grid{grid-template-columns:1fr}.map{grid-template-columns:repeat(2,1fr)}.guide svg{width:65px}}select{font:inherit;padding:10px;border-radius:10px;max-width:100%}.guide{background:linear-gradient(115deg,#203e50,#1b2e43)}.gate.active{box-shadow:0 0 18px #e6c28055}.evidence:hover:not(:disabled){border-color:#e6c280;transform:translateY(-2px)}.remedy{margin:10px 0;padding:12px;border:1px solid #e6c280;border-radius:12px}.remedy button{margin:4px}.gate span{font-size:32px} @media(prefers-reduced-motion:no-preference){.evidence{transition:transform .15s}}  .scene svg{width:100%;height:auto;max-height:205px;display:block;border-radius:12px}.scene{margin-bottom:12px}.journal{font-size:14px;color:#f2d79d;margin-bottom:8px}.guide svg{width:130px;max-width:28%}.gate{position:relative;overflow:hidden;background:#203649}.gate.active{background:#304d56}.gate.done{background:#245849}.evidence{border-width:2px}.evidence svg{background:#172a39;border-radius:9px;padding:7px}.status b,.status span{direction:ltr;unicode-bidi:isolate}.selected{border:1px solid #526d7b}.archive-record{border-right:4px solid #d9b16c;padding:12px;background:#182e40;border-radius:8px;margin:8px 0} @media(max-width:520px){.guide{align-items:flex-start}.guide svg{width:80px}} 
+#bag details{margin:8px 0} #hintBtn{min-height:44px} #hintText{color:#f9dc9e} .archive-record button{margin:4px} @media(prefers-reduced-motion:reduce){*{transition:none!important}}&lt;/style&gt;&lt;main&gt;&lt;header&gt;&lt;small&gt;أرشيف الزمن • الابتدائية الثانية بالقاعدة الجوية&lt;/small&gt;&lt;h1&gt;رحلة التاريخ الزمنية&lt;/h1&gt;&lt;p&gt;محققة الأرشيف: أعيدي بناء سجل التاريخ بالأدلة، لا بالتخمين.&lt;/p&gt;&lt;/header&gt;&lt;section class=&quot;guide&quot;&gt;&lt;svg aria-label=&quot;رحالة الزمن، شخصية خيالية&quot; role=&quot;img&quot; viewbox=&quot;0 0 180 190&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot;&gt;&lt;rect fill=&quot;#16384a&quot; height=&quot;190&quot; rx=&quot;18&quot; width=&quot;180&quot;&gt;&lt;/rect&gt;&lt;circle cx=&quot;90&quot; cy=&quot;79&quot; fill=&quot;#d9b16c&quot; opacity=&quot;.18&quot; r=&quot;65&quot;&gt;&lt;/circle&gt;&lt;circle cx=&quot;90&quot; cy=&quot;79&quot; fill=&quot;none&quot; r=&quot;55&quot; stroke=&quot;#d9b16c&quot; stroke-dasharray=&quot;2 7&quot; stroke-width=&quot;2&quot;&gt;&lt;/circle&gt;&lt;path d=&quot;M23 190v-35q0-33 42-48h50q42 15 42 48v35&quot; fill=&quot;#327b80&quot; stroke=&quot;#b2d1bf&quot; stroke-width=&quot;2&quot;&gt;&lt;/path&gt;&lt;path d=&quot;M45 150l45 33 45-33-18-37H64Z&quot; fill=&quot;#e2bf81&quot;&gt;&lt;/path&gt;&lt;path d=&quot;M45 85Q31 13 90 12q61 1 45 73l-12 41H57Z&quot; fill=&quot;#234c56&quot;&gt;&lt;/path&gt;&lt;path d=&quot;M60 54q30-33 60 0v31q0 32-30 39-30-7-30-39Z&quot; fill=&quot;#edc6a2&quot;&gt;&lt;/path&gt;&lt;path d=&quot;M57 60q15-32 33-32t34 32&quot; fill=&quot;none&quot; stroke=&quot;#d5b478&quot; stroke-width=&quot;6&quot;&gt;&lt;/path&gt;&lt;path d=&quot;M72 76h7m22 0h7&quot; stroke=&quot;#403937&quot; stroke-linecap=&quot;round&quot; stroke-width=&quot;4&quot;&gt;&lt;/path&gt;&lt;path d=&quot;M81 100q9 7 18 0&quot; fill=&quot;none&quot; stroke=&quot;#a15e52&quot; stroke-linecap=&quot;round&quot; stroke-width=&quot;3&quot;&gt;&lt;/path&gt;&lt;circle cx=&quot;90&quot; cy=&quot;151&quot; fill=&quot;#224759&quot; r=&quot;12&quot; stroke=&quot;#f3d29b&quot; stroke-width=&quot;3&quot;&gt;&lt;/circle&gt;&lt;path d=&quot;M90 141l4 10-4 10-4-10Z&quot; fill=&quot;#f3d29b&quot;&gt;&lt;/path&gt;&lt;path d=&quot;M35 168h22m66 0h22&quot; stroke=&quot;#b7d0bd&quot; stroke-width=&quot;3&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;div&gt;&lt;strong&gt;رحّالة الزمن&lt;/strong&gt;&lt;p id=&quot;guide&quot;&gt;أربع سجلات فقدت أدلتها. افحصي الأثر، استنتجي معناه، ثم رتبي الأحداث واختبري صحة سجل مشكوك فيه لإصلاح كل بوابة.&lt;/p&gt;&lt;label for=&quot;route&quot;&gt;اختاري ملف التحقيق: لكل ملف مهام مختلفة، وفي الملف الثاني بعض الخطوط الزمنية معكوسة.&lt;/label&gt; &lt;select id=&quot;route&quot;&gt;&lt;option value=&quot;0&quot;&gt;السجلات المفقودة&lt;/option&gt;&lt;option value=&quot;1&quot;&gt;السجلات المتعارضة&lt;/option&gt;&lt;/select&gt; &lt;button id=&quot;start&quot;&gt;ابدئي / متابعة&lt;/button&gt; &lt;button class=&quot;sub&quot; id=&quot;reset&quot;&gt;إعادة البداية&lt;/button&gt;&lt;/div&gt;&lt;/section&gt;&lt;section&gt;&lt;div class=&quot;map&quot; id=&quot;map&quot;&gt;&lt;/div&gt;&lt;div class=&quot;status&quot;&gt;&lt;b id=&quot;score&quot;&gt;النقاط: 0 / 160&lt;/b&gt;&lt;span id=&quot;keys&quot;&gt;المفاتيح: 0 / 4&lt;/span&gt;&lt;/div&gt;&lt;progress aria-label=&quot;تقدم التحديات&quot; id=&quot;progress&quot; max=&quot;16&quot; value=&quot;0&quot;&gt;&lt;/progress&gt;&lt;/section&gt;&lt;section hidden=&quot;&quot; id=&quot;play&quot;&gt;&lt;div class=&quot;scene&quot; id=&quot;scene&quot;&gt;&lt;/div&gt;&lt;div aria-live=&quot;polite&quot; class=&quot;journal&quot; id=&quot;journal&quot;&gt;&lt;/div&gt;&lt;small id=&quot;stage&quot;&gt;&lt;/small&gt;&lt;h2 id=&quot;title&quot;&gt;&lt;/h2&gt;&lt;p id=&quot;prompt&quot;&gt;&lt;/p&gt;&lt;div id=&quot;choices&quot;&gt;&lt;/div&gt;&lt;p aria-live=&quot;polite&quot; class=&quot;feedback&quot; id=&quot;feedback&quot;&gt;&lt;/p&gt;&lt;button hidden=&quot;&quot; id=&quot;next&quot;&gt;تابعي ←&lt;/button&gt;&lt;/section&gt;&lt;section&gt;&lt;h2&gt;مهمة فريق التطوير&lt;/h2&gt;&lt;p&gt;صممي بطاقة دليل من درس التاريخ، واشرحي لماذا تدعم الاستنتاج. راجعي محتواها مع المعلمة قبل إضافتها.&lt;/p&gt;&lt;small&gt;الرسوم تمثيلات تعليمية مبسطة وليست صورًا أثرية. لا تُجمع بيانات شخصية.&lt;/small&gt;&lt;/section&gt;&lt;/main&gt;&lt;script&gt;const scenery=[&quot;&lt;svg xmlns=\&quot;http://www.w3.org/2000/svg\&quot; viewBox=\&quot;0 0 640 220\&quot; role=\&quot;img\&quot; aria-label=\&quot;مشهد تخيلي تعليمي\&quot;&gt;&lt;defs&gt;&lt;linearGradient id=\&quot;sky0\&quot; x2=\&quot;0\&quot; y2=\&quot;1\&quot;&gt;&lt;stop stop-color=\&quot;#80533f\&quot;/&gt;&lt;stop offset=\&quot;1\&quot; stop-color=\&quot;#e6ae68\&quot;/&gt;&lt;/linearGradient&gt;&lt;/defs&gt;&lt;rect width=\&quot;640\&quot; height=\&quot;220\&quot; fill=\&quot;url(#sky0)\&quot;/&gt;&lt;circle cx=\&quot;510\&quot; cy=\&quot;48\&quot; r=\&quot;30\&quot; fill=\&quot;#ffe5ad\&quot; opacity=\&quot;.85\&quot;/&gt;&lt;path d=\&quot;M0 150L85 91 150 135 240 70 330 143 415 95 520 145 640 105V220H0Z\&quot; fill=\&quot;#80533f\&quot; opacity=\&quot;.6\&quot;/&gt;&lt;path d=\&quot;M0 177Q180 140 310 179T640 161V220H0Z\&quot; fill=\&quot;#d4a374\&quot;/&gt;&lt;path d=\&quot;M55 182v-30h35v-30h35V92h40V62h55v30h40v30h35v30h35v30Z\&quot; fill=\&quot;#b98552\&quot; stroke=\&quot;#704a35\&quot; stroke-width=\&quot;3\&quot;/&gt;&lt;path d=\&quot;M68 150h250M102 120h180M137 90h110\&quot; stroke=\&quot;#e5bc81\&quot; stroke-width=\&quot;4\&quot;/&gt;&lt;path d=\&quot;M172 182l25-100 25 100\&quot; fill=\&quot;#e1b781\&quot;/&gt;&lt;path d=\&quot;M0 200Q210 158 640 205\&quot; fill=\&quot;none\&quot; stroke=\&quot;#6da0a0\&quot; stroke-width=\&quot;20\&quot;/&gt;&lt;rect x=\&quot;9\&quot; y=\&quot;9\&quot; width=\&quot;622\&quot; height=\&quot;202\&quot; rx=\&quot;10\&quot; fill=\&quot;none\&quot; stroke=\&quot;#f4d6a0\&quot; opacity=\&quot;.55\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;&lt;svg xmlns=\&quot;http://www.w3.org/2000/svg\&quot; viewBox=\&quot;0 0 640 220\&quot; role=\&quot;img\&quot; aria-label=\&quot;مشهد تخيلي تعليمي\&quot;&gt;&lt;defs&gt;&lt;linearGradient id=\&quot;sky1\&quot; x2=\&quot;0\&quot; y2=\&quot;1\&quot;&gt;&lt;stop stop-color=\&quot;#254e5a\&quot;/&gt;&lt;stop offset=\&quot;1\&quot; stop-color=\&quot;#68b7b0\&quot;/&gt;&lt;/linearGradient&gt;&lt;/defs&gt;&lt;rect width=\&quot;640\&quot; height=\&quot;220\&quot; fill=\&quot;url(#sky1)\&quot;/&gt;&lt;circle cx=\&quot;510\&quot; cy=\&quot;48\&quot; r=\&quot;30\&quot; fill=\&quot;#ffe5ad\&quot; opacity=\&quot;.85\&quot;/&gt;&lt;path d=\&quot;M0 150L85 91 150 135 240 70 330 143 415 95 520 145 640 105V220H0Z\&quot; fill=\&quot;#254e5a\&quot; opacity=\&quot;.6\&quot;/&gt;&lt;path d=\&quot;M0 177Q180 140 310 179T640 161V220H0Z\&quot; fill=\&quot;#c5b28d\&quot;/&gt;&lt;path d=\&quot;M30 185Q200 130 330 165T620 155\&quot; stroke=\&quot;#f4dfb7\&quot; stroke-width=\&quot;14\&quot; fill=\&quot;none\&quot; stroke-dasharray=\&quot;8 8\&quot;/&gt;&lt;g fill=\&quot;#c48e64\&quot; stroke=\&quot;#593e37\&quot; stroke-width=\&quot;3\&quot;&gt;&lt;rect x=\&quot;70\&quot; y=\&quot;123\&quot; width=\&quot;82\&quot; height=\&quot;56\&quot;/&gt;&lt;rect x=\&quot;450\&quot; y=\&quot;100\&quot; width=\&quot;90\&quot; height=\&quot;70\&quot;/&gt;&lt;path d=\&quot;M450 100l45-35 45 35Z\&quot;/&gt;&lt;/g&gt;&lt;g fill=\&quot;#234c43\&quot;&gt;&lt;path d=\&quot;M570 180V85h8v95M574 95q-44-38-55-4 33-12 55 14 25-36 55-12-33-40-55 2Z\&quot;/&gt;&lt;circle cx=\&quot;113\&quot; cy=\&quot;147\&quot; r=\&quot;8\&quot;/&gt;&lt;circle cx=\&quot;495\&quot; cy=\&quot;136\&quot; r=\&quot;8\&quot;/&gt;&lt;/g&gt;&lt;rect x=\&quot;9\&quot; y=\&quot;9\&quot; width=\&quot;622\&quot; height=\&quot;202\&quot; rx=\&quot;10\&quot; fill=\&quot;none\&quot; stroke=\&quot;#f4d6a0\&quot; opacity=\&quot;.55\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;&lt;svg xmlns=\&quot;http://www.w3.org/2000/svg\&quot; viewBox=\&quot;0 0 640 220\&quot; role=\&quot;img\&quot; aria-label=\&quot;مشهد تخيلي تعليمي\&quot;&gt;&lt;defs&gt;&lt;linearGradient id=\&quot;sky2\&quot; x2=\&quot;0\&quot; y2=\&quot;1\&quot;&gt;&lt;stop stop-color=\&quot;#79523f\&quot;/&gt;&lt;stop offset=\&quot;1\&quot; stop-color=\&quot;#d0a76b\&quot;/&gt;&lt;/linearGradient&gt;&lt;/defs&gt;&lt;rect width=\&quot;640\&quot; height=\&quot;220\&quot; fill=\&quot;url(#sky2)\&quot;/&gt;&lt;circle cx=\&quot;510\&quot; cy=\&quot;48\&quot; r=\&quot;30\&quot; fill=\&quot;#ffe5ad\&quot; opacity=\&quot;.85\&quot;/&gt;&lt;path d=\&quot;M0 150L85 91 150 135 240 70 330 143 415 95 520 145 640 105V220H0Z\&quot; fill=\&quot;#79523f\&quot; opacity=\&quot;.6\&quot;/&gt;&lt;path d=\&quot;M0 177Q180 140 310 179T640 161V220H0Z\&quot; fill=\&quot;#e1bc83\&quot;/&gt;&lt;g fill=\&quot;#b98752\&quot; stroke=\&quot;#704c38\&quot; stroke-width=\&quot;3\&quot;&gt;&lt;path d=\&quot;M40 190V90h25V72h18v18h22V72h18v18h25v100Z\&quot;/&gt;&lt;path d=\&quot;M148 190V120h40v-18h18v18h40v-18h18v18h60v70Z\&quot;/&gt;&lt;path d=\&quot;M324 190V70h24V50h18v20h24V50h18v20h24v120Z\&quot;/&gt;&lt;/g&gt;&lt;g fill=\&quot;#513a32\&quot;&gt;&lt;path d=\&quot;M80 190v-36q20-28 40 0v36M220 190v-32q20-24 40 0v32\&quot;/&gt;&lt;path d=\&quot;M70 110h10v18H70m42-18h10v18h-10m236-35h12v18h-12m44-18h12v18h-12\&quot;/&gt;&lt;/g&gt;&lt;path d=\&quot;M0 198h640\&quot; stroke=\&quot;#f0d3a2\&quot; stroke-width=\&quot;5\&quot;/&gt;&lt;rect x=\&quot;9\&quot; y=\&quot;9\&quot; width=\&quot;622\&quot; height=\&quot;202\&quot; rx=\&quot;10\&quot; fill=\&quot;none\&quot; stroke=\&quot;#f4d6a0\&quot; opacity=\&quot;.55\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;&lt;svg xmlns=\&quot;http://www.w3.org/2000/svg\&quot; viewBox=\&quot;0 0 640 220\&quot; role=\&quot;img\&quot; aria-label=\&quot;مشهد تخيلي تعليمي\&quot;&gt;&lt;defs&gt;&lt;linearGradient id=\&quot;sky3\&quot; x2=\&quot;0\&quot; y2=\&quot;1\&quot;&gt;&lt;stop stop-color=\&quot;#344968\&quot;/&gt;&lt;stop offset=\&quot;1\&quot; stop-color=\&quot;#8badd9\&quot;/&gt;&lt;/linearGradient&gt;&lt;/defs&gt;&lt;rect width=\&quot;640\&quot; height=\&quot;220\&quot; fill=\&quot;url(#sky3)\&quot;/&gt;&lt;circle cx=\&quot;510\&quot; cy=\&quot;48\&quot; r=\&quot;30\&quot; fill=\&quot;#ffe5ad\&quot; opacity=\&quot;.85\&quot;/&gt;&lt;path d=\&quot;M0 150L85 91 150 135 240 70 330 143 415 95 520 145 640 105V220H0Z\&quot; fill=\&quot;#344968\&quot; opacity=\&quot;.6\&quot;/&gt;&lt;path d=\&quot;M0 177Q180 140 310 179T640 161V220H0Z\&quot; fill=\&quot;#7898bd\&quot;/&gt;&lt;g fill=\&quot;#233a56\&quot; stroke=\&quot;#9dc5df\&quot; stroke-width=\&quot;3\&quot;&gt;&lt;rect x=\&quot;50\&quot; y=\&quot;90\&quot; width=\&quot;100\&quot; height=\&quot;95\&quot; rx=\&quot;8\&quot;/&gt;&lt;rect x=\&quot;170\&quot; y=\&quot;105\&quot; width=\&quot;120\&quot; height=\&quot;80\&quot; rx=\&quot;6\&quot;/&gt;&lt;rect x=\&quot;390\&quot; y=\&quot;80\&quot; width=\&quot;175\&quot; height=\&quot;95\&quot; rx=\&quot;9\&quot;/&gt;&lt;/g&gt;&lt;g stroke=\&quot;#e9cc94\&quot; stroke-width=\&quot;4\&quot; fill=\&quot;none\&quot;&gt;&lt;path d=\&quot;M68 110h64m-64 14h64m-64 14h45M190 125h80m-80 15h80m-80 15h60M420 105h110m-110 15h80m-80 15h100M475 175v20m-45 0h90\&quot;/&gt;&lt;path d=\&quot;M150 145h20m120 0h100\&quot; stroke-dasharray=\&quot;5 8\&quot;/&gt;&lt;/g&gt;&lt;rect x=\&quot;9\&quot; y=\&quot;9\&quot; width=\&quot;622\&quot; height=\&quot;202\&quot; rx=\&quot;10\&quot; fill=\&quot;none\&quot; stroke=\&quot;#f4d6a0\&quot; opacity=\&quot;.55\&quot;/&gt;&lt;/svg&gt;&quot;];const cases=[{&quot;name&quot;: &quot;الحضارات القديمة&quot;, &quot;icon&quot;: &quot;▤&quot;, &quot;color&quot;: &quot;#ce995a&quot;, &quot;mission&quot;: &quot;فقد الأرشيف بطاقة بداية الكتابة. ابحثي عن أثر يحمل علامات مكتوبة.&quot;, &quot;cards&quot;: [[&quot;لوح طيني&quot;, &quot;علامات مسمارية محفورة على الطين&quot;, &quot;tablet&quot;, &quot;&lt;svg viewBox=\&quot;0 0 120 90\&quot; role=\&quot;img\&quot; aria-label=\&quot;رسم تعليمي مبسط\&quot;&gt;&lt;rect x=\&quot;22\&quot; y=\&quot;12\&quot; width=\&quot;76\&quot; height=\&quot;64\&quot; rx=\&quot;10\&quot; fill=\&quot;#b9804c\&quot;/&gt;&lt;path d=\&quot;M35 28l12 8-12 8m22-16 12 8-12 8m-22 8 12 8-12 8m22-16 12 8-12 8\&quot; stroke=\&quot;#52331d\&quot; stroke-width=\&quot;4\&quot; fill=\&quot;none\&quot;/&gt;&lt;/svg&gt;&quot;], [&quot;كتاب مطبوع&quot;, &quot;صفحات متطابقة بالحبر&quot;, &quot;book&quot;, &quot;&lt;svg viewBox=\&quot;0 0 120 90\&quot; role=\&quot;img\&quot; aria-label=\&quot;رسم تعليمي مبسط\&quot;&gt;&lt;path d=\&quot;M10 20Q35 9 60 25Q85 9 110 20V70Q85 59 60 75Q35 59 10 70Z\&quot; fill=\&quot;#f3dbac\&quot; stroke=\&quot;#ad8b50\&quot; stroke-width=\&quot;3\&quot;/&gt;&lt;path d=\&quot;M60 25V75M22 34h26m-26 12h26m24-12h26m-26 12h26\&quot; stroke=\&quot;#806444\&quot; stroke-width=\&quot;3\&quot;/&gt;&lt;/svg&gt;&quot;], [&quot;حاسوب&quot;, &quot;شاشة تعرض نصًا رقميًا&quot;, &quot;computer&quot;, &quot;&lt;svg viewBox=\&quot;0 0 120 90\&quot; role=\&quot;img\&quot; aria-label=\&quot;رسم تعليمي مبسط\&quot;&gt;&lt;rect x=\&quot;13\&quot; y=\&quot;12\&quot; width=\&quot;94\&quot; height=\&quot;55\&quot; rx=\&quot;6\&quot; fill=\&quot;#547790\&quot; stroke=\&quot;#a8d6dd\&quot; stroke-width=\&quot;3\&quot;/&gt;&lt;path d=\&quot;M30 28h60m-60 12h40m-10 27v12m-24 0h48\&quot; stroke=\&quot;#ddf1ef\&quot; stroke-width=\&quot;4\&quot;/&gt;&lt;/svg&gt;&quot;]], &quot;evidence&quot;: 0, &quot;inference&quot;: &quot;لماذا يعد اللوح دليلًا مناسبًا؟&quot;, &quot;options&quot;: [&quot;لأن العلامات توثق استخدام الكتابة&quot;, &quot;لأنه مصنوع من معدن&quot;, &quot;لأنه يعرض نصًا رقميًا&quot;], &quot;answer&quot;: 0, &quot;explain&quot;: &quot;العلامات المسمارية على الألواح دليل على الكتابة في بلاد الرافدين.&quot;, &quot;order&quot;: [&quot;الحاسوب&quot;, &quot;الكتابة المسمارية&quot;, &quot;الطباعة&quot;], &quot;correct&quot;: [&quot;الكتابة المسمارية&quot;, &quot;الطباعة&quot;, &quot;الحاسوب&quot;]}, {&quot;name&quot;: &quot;التاريخ الإسلامي&quot;, &quot;icon&quot;: &quot;✦&quot;, &quot;color&quot;: &quot;#6fb9b0&quot;, &quot;mission&quot;: &quot;تحتاج خريطة الهجرة إلى دليل يحدد مكان الوصول.&quot;, &quot;cards&quot;: [[&quot;خريطة تعليمية&quot;, &quot;مسار من مكة إلى المدينة&quot;, &quot;map&quot;, &quot;&lt;svg viewBox=\&quot;0 0 120 90\&quot; role=\&quot;img\&quot; aria-label=\&quot;رسم تعليمي مبسط\&quot;&gt;&lt;path d=\&quot;M10 16l32 9 36-9 32 9v50l-32-9-36 9-32-9z\&quot; fill=\&quot;#d9c59a\&quot;/&gt;&lt;path d=\&quot;M28 56Q50 11 91 40\&quot; stroke=\&quot;#316b64\&quot; stroke-width=\&quot;4\&quot; stroke-dasharray=\&quot;5 5\&quot; fill=\&quot;none\&quot;/&gt;&lt;circle cx=\&quot;28\&quot; cy=\&quot;56\&quot; r=\&quot;6\&quot; fill=\&quot;#9a4d3e\&quot;/&gt;&lt;circle cx=\&quot;91\&quot; cy=\&quot;40\&quot; r=\&quot;6\&quot; fill=\&quot;#316b64\&quot;/&gt;&lt;/svg&gt;&quot;], [&quot;لوح طيني&quot;, &quot;علامات من بلاد الرافدين&quot;, &quot;tablet&quot;, &quot;&lt;svg viewBox=\&quot;0 0 120 90\&quot; role=\&quot;img\&quot; aria-label=\&quot;رسم تعليمي مبسط\&quot;&gt;&lt;rect x=\&quot;22\&quot; y=\&quot;12\&quot; width=\&quot;76\&quot; height=\&quot;64\&quot; rx=\&quot;10\&quot; fill=\&quot;#b9804c\&quot;/&gt;&lt;path d=\&quot;M35 28l12 8-12 8m22-16 12 8-12 8m-22 8 12 8-12 8m22-16 12 8-12 8\&quot; stroke=\&quot;#52331d\&quot; stroke-width=\&quot;4\&quot; fill=\&quot;none\&quot;/&gt;&lt;/svg&gt;&quot;], [&quot;كتاب مطبوع&quot;, &quot;صفحات من عصر الطباعة&quot;, &quot;book&quot;, &quot;&lt;svg viewBox=\&quot;0 0 120 90\&quot; role=\&quot;img\&quot; aria-label=\&quot;رسم تعليمي مبسط\&quot;&gt;&lt;path d=\&quot;M10 20Q35 9 60 25Q85 9 110 20V70Q85 59 60 75Q35 59 10 70Z\&quot; fill=\&quot;#f3dbac\&quot; stroke=\&quot;#ad8b50\&quot; stroke-width=\&quot;3\&quot;/&gt;&lt;path d=\&quot;M60 25V75M22 34h26m-26 12h26m24-12h26m-26 12h26\&quot; stroke=\&quot;#806444\&quot; stroke-width=\&quot;3\&quot;/&gt;&lt;/svg&gt;&quot;]], &quot;evidence&quot;: 0, &quot;inference&quot;: &quot;ما المدينة التي وصل إليها النبي ﷺ في الهجرة؟&quot;, &quot;options&quot;: [&quot;بغداد&quot;, &quot;المدينة المنورة&quot;, &quot;القاهرة&quot;], &quot;answer&quot;: 1, &quot;explain&quot;: &quot;الهجرة من مكة إلى المدينة كانت سنة 622م. الخريطة تمثيل تعليمي وليست وثيقة أثرية.&quot;, &quot;order&quot;: [&quot;فتح مكة 630م&quot;, &quot;الهجرة 622م&quot;, &quot;بداية الوحي 610م&quot;], &quot;correct&quot;: [&quot;بداية الوحي 610م&quot;, &quot;الهجرة 622م&quot;, &quot;فتح مكة 630م&quot;]}, {&quot;name&quot;: &quot;تاريخ الوطن&quot;, &quot;icon&quot;: &quot;◆&quot;, &quot;color&quot;: &quot;#8bc49a&quot;, &quot;mission&quot;: &quot;اختلط سجل تأسيس الدولة السعودية الأولى بسجل التوحيد. اختاري بطاقة التأسيس.&quot;, &quot;cards&quot;: [[&quot;سجل التأسيس&quot;, &quot;الدرعية • 1727م&quot;, &quot;fort&quot;, &quot;&lt;svg viewBox=\&quot;0 0 120 90\&quot; role=\&quot;img\&quot; aria-label=\&quot;رسم تعليمي مبسط\&quot;&gt;&lt;path d=\&quot;M12 74V30h12V18h13v12h46V18h13v12h12v44Z\&quot; fill=\&quot;#c99559\&quot;/&gt;&lt;path d=\&quot;M50 74V52q10-15 20 0v22\&quot; fill=\&quot;#56402c\&quot;/&gt;&lt;path d=\&quot;M37 42h8m30 0h8\&quot; stroke=\&quot;#56402c\&quot; stroke-width=\&quot;5\&quot;/&gt;&lt;/svg&gt;&quot;], [&quot;سجل التوحيد&quot;, &quot;المملكة العربية السعودية • 1932م&quot;, &quot;flag&quot;, &quot;&lt;svg viewBox=\&quot;0 0 120 90\&quot; role=\&quot;img\&quot; aria-label=\&quot;رسم تعليمي مبسط\&quot;&gt;&lt;rect x=\&quot;18\&quot; y=\&quot;12\&quot; width=\&quot;88\&quot; height=\&quot;52\&quot; rx=\&quot;4\&quot; fill=\&quot;#287b61\&quot;/&gt;&lt;path d=\&quot;M18 12v68M38 37h48\&quot; stroke=\&quot;#e4eedf\&quot; stroke-width=\&quot;3\&quot;/&gt;&lt;/svg&gt;&quot;], [&quot;سجل الفضاء&quot;, &quot;رحلة فضائية • 1985م&quot;, &quot;computer&quot;, &quot;&lt;svg viewBox=\&quot;0 0 120 90\&quot; role=\&quot;img\&quot; aria-label=\&quot;رسم تعليمي مبسط\&quot;&gt;&lt;rect x=\&quot;13\&quot; y=\&quot;12\&quot; width=\&quot;94\&quot; height=\&quot;55\&quot; rx=\&quot;6\&quot; fill=\&quot;#547790\&quot; stroke=\&quot;#a8d6dd\&quot; stroke-width=\&quot;3\&quot;/&gt;&lt;path d=\&quot;M30 28h60m-60 12h40m-10 27v12m-24 0h48\&quot; stroke=\&quot;#ddf1ef\&quot; stroke-width=\&quot;4\&quot;/&gt;&lt;/svg&gt;&quot;]], &quot;evidence&quot;: 0, &quot;inference&quot;: &quot;ماذا نستنتج من اختلاف التاريخين 1727 و1932؟&quot;, &quot;options&quot;: [&quot;حدثا في السنة نفسها&quot;, &quot;التوحيد سبق التأسيس&quot;, &quot;التأسيس سبق التوحيد&quot;], &quot;answer&quot;: 2, &quot;explain&quot;: &quot;تأسست الدولة السعودية الأولى عام 1727م، وأعلن توحيد المملكة عام 1932م.&quot;, &quot;order&quot;: [&quot;التوحيد 1932م&quot;, &quot;رحلة سلطان بن سلمان 1985م&quot;, &quot;التأسيس 1727م&quot;], &quot;correct&quot;: [&quot;التأسيس 1727م&quot;, &quot;التوحيد 1932م&quot;, &quot;رحلة سلطان بن سلمان 1985م&quot;]}, {&quot;name&quot;: &quot;المعرفة الحديثة&quot;, &quot;icon&quot;: &quot;◈&quot;, &quot;color&quot;: &quot;#99aaf5&quot;, &quot;mission&quot;: &quot;تعطلت بطاقة نشر المعرفة. اختاري أداة تتيح نسخ صفحات كثيرة متطابقة قبل الحاسوب.&quot;, &quot;cards&quot;: [[&quot;حاسوب&quot;, &quot;معالجة رقمية&quot;, &quot;computer&quot;, &quot;&lt;svg viewBox=\&quot;0 0 120 90\&quot; role=\&quot;img\&quot; aria-label=\&quot;رسم تعليمي مبسط\&quot;&gt;&lt;rect x=\&quot;13\&quot; y=\&quot;12\&quot; width=\&quot;94\&quot; height=\&quot;55\&quot; rx=\&quot;6\&quot; fill=\&quot;#547790\&quot; stroke=\&quot;#a8d6dd\&quot; stroke-width=\&quot;3\&quot;/&gt;&lt;path d=\&quot;M30 28h60m-60 12h40m-10 27v12m-24 0h48\&quot; stroke=\&quot;#ddf1ef\&quot; stroke-width=\&quot;4\&quot;/&gt;&lt;/svg&gt;&quot;], [&quot;كتاب مطبوع&quot;, &quot;نسخ متعددة من نص واحد&quot;, &quot;book&quot;, &quot;&lt;svg viewBox=\&quot;0 0 120 90\&quot; role=\&quot;img\&quot; aria-label=\&quot;رسم تعليمي مبسط\&quot;&gt;&lt;path d=\&quot;M10 20Q35 9 60 25Q85 9 110 20V70Q85 59 60 75Q35 59 10 70Z\&quot; fill=\&quot;#f3dbac\&quot; stroke=\&quot;#ad8b50\&quot; stroke-width=\&quot;3\&quot;/&gt;&lt;path d=\&quot;M60 25V75M22 34h26m-26 12h26m24-12h26m-26 12h26\&quot; stroke=\&quot;#806444\&quot; stroke-width=\&quot;3\&quot;/&gt;&lt;/svg&gt;&quot;], [&quot;لوح طيني&quot;, &quot;كتابة يدوية على الطين&quot;, &quot;tablet&quot;, &quot;&lt;svg viewBox=\&quot;0 0 120 90\&quot; role=\&quot;img\&quot; aria-label=\&quot;رسم تعليمي مبسط\&quot;&gt;&lt;rect x=\&quot;22\&quot; y=\&quot;12\&quot; width=\&quot;76\&quot; height=\&quot;64\&quot; rx=\&quot;10\&quot; fill=\&quot;#b9804c\&quot;/&gt;&lt;path d=\&quot;M35 28l12 8-12 8m22-16 12 8-12 8m-22 8 12 8-12 8m22-16 12 8-12 8\&quot; stroke=\&quot;#52331d\&quot; stroke-width=\&quot;4\&quot; fill=\&quot;none\&quot;/&gt;&lt;/svg&gt;&quot;]], &quot;evidence&quot;: 1, &quot;inference&quot;: &quot;كيف ساعدت الطباعة على انتشار المعرفة؟&quot;, &quot;options&quot;: [&quot;بتسهيل نسخ الكتب وتوزيعها&quot;, &quot;بمنع تداول الكتب&quot;, &quot;بإلغاء الكتابة&quot;], &quot;answer&quot;: 0, &quot;explain&quot;: &quot;أتاحت الطباعة إنتاج نسخ متعددة من الكتب، مما ساعد على انتشار المعرفة.&quot;, &quot;order&quot;: [&quot;الإنترنت&quot;, &quot;الطباعة بالحروف المتحركة في أوروبا&quot;, &quot;الحاسوب الإلكتروني&quot;], &quot;correct&quot;: [&quot;الطباعة بالحروف المتحركة في أوروبا&quot;, &quot;الحاسوب الإلكتروني&quot;, &quot;الإنترنت&quot;]}];const routeCases=[{&quot;name&quot;: &quot;الحضارات القديمة&quot;, &quot;icon&quot;: &quot;▤&quot;, &quot;color&quot;: &quot;#ce995a&quot;, &quot;mission&quot;: &quot;وجدت المحققة نسخًا ورقية متطابقة. اختاري الدليل الذي يفسر طريقة إنتاجها.&quot;, &quot;cards&quot;: [[&quot;لوح طيني&quot;, &quot;علامات مسمارية محفورة على الطين&quot;, &quot;tablet&quot;, &quot;&lt;svg viewBox=\&quot;0 0 120 90\&quot; role=\&quot;img\&quot; aria-label=\&quot;رسم تعليمي مبسط\&quot;&gt;&lt;rect x=\&quot;22\&quot; y=\&quot;12\&quot; width=\&quot;76\&quot; height=\&quot;64\&quot; rx=\&quot;10\&quot; fill=\&quot;#b9804c\&quot;/&gt;&lt;path d=\&quot;M35 28l12 8-12 8m22-16 12 8-12 8m-22 8 12 8-12 8m22-16 12 8-12 8\&quot; stroke=\&quot;#52331d\&quot; stroke-width=\&quot;4\&quot; fill=\&quot;none\&quot;/&gt;&lt;/svg&gt;&quot;], [&quot;كتاب مطبوع&quot;, &quot;صفحات متطابقة بالحبر&quot;, &quot;book&quot;, &quot;&lt;svg viewBox=\&quot;0 0 120 90\&quot; role=\&quot;img\&quot; aria-label=\&quot;رسم تعليمي مبسط\&quot;&gt;&lt;path d=\&quot;M10 20Q35 9 60 25Q85 9 110 20V70Q85 59 60 75Q35 59 10 70Z\&quot; fill=\&quot;#f3dbac\&quot; stroke=\&quot;#ad8b50\&quot; stroke-width=\&quot;3\&quot;/&gt;&lt;path d=\&quot;M60 25V75M22 34h26m-26 12h26m24-12h26m-26 12h26\&quot; stroke=\&quot;#806444\&quot; stroke-width=\&quot;3\&quot;/&gt;&lt;/svg&gt;&quot;], [&quot;حاسوب&quot;, &quot;شاشة تعرض نصًا رقميًا&quot;, &quot;computer&quot;, &quot;&lt;svg viewBox=\&quot;0 0 120 90\&quot; role=\&quot;img\&quot; aria-label=\&quot;رسم تعليمي مبسط\&quot;&gt;&lt;rect x=\&quot;13\&quot; y=\&quot;12\&quot; width=\&quot;94\&quot; height=\&quot;55\&quot; rx=\&quot;6\&quot; fill=\&quot;#547790\&quot; stroke=\&quot;#a8d6dd\&quot; stroke-width=\&quot;3\&quot;/&gt;&lt;path d=\&quot;M30 28h60m-60 12h40m-10 27v12m-24 0h48\&quot; stroke=\&quot;#ddf1ef\&quot; stroke-width=\&quot;4\&quot;/&gt;&lt;/svg&gt;&quot;]], &quot;evidence&quot;: 1, &quot;inference&quot;: &quot;ما الفرق بين اللوح الطيني والكتاب المطبوع؟&quot;, &quot;options&quot;: [&quot;كلاهما رقمي&quot;, &quot;الطباعة تسهّل تكرار النسخ&quot;, &quot;اللوح أحدث من الحاسوب&quot;], &quot;answer&quot;: 1, &quot;explain&quot;: &quot;الطباعة تتيح إنتاج نسخ متعددة؛ الكتابة على الطين كانت يدوية.&quot;, &quot;order&quot;: [&quot;الطباعة&quot;, &quot;الإنترنت&quot;, &quot;الكتابة المسمارية&quot;], &quot;correct&quot;: [&quot;الكتابة المسمارية&quot;, &quot;الطباعة&quot;, &quot;الإنترنت&quot;]}, {&quot;name&quot;: &quot;التاريخ الإسلامي&quot;, &quot;icon&quot;: &quot;✦&quot;, &quot;color&quot;: &quot;#6fb9b0&quot;, &quot;mission&quot;: &quot;وصل بلاغ عن مسار بين مدينتين. اختاري وسيلة توضح المكان لا مادة الكتابة.&quot;, &quot;cards&quot;: [[&quot;خريطة تعليمية&quot;, &quot;مسار من مكة إلى المدينة&quot;, &quot;map&quot;, &quot;&lt;svg viewBox=\&quot;0 0 120 90\&quot; role=\&quot;img\&quot; aria-label=\&quot;رسم تعليمي مبسط\&quot;&gt;&lt;path d=\&quot;M10 16l32 9 36-9 32 9v50l-32-9-36 9-32-9z\&quot; fill=\&quot;#d9c59a\&quot;/&gt;&lt;path d=\&quot;M28 56Q50 11 91 40\&quot; stroke=\&quot;#316b64\&quot; stroke-width=\&quot;4\&quot; stroke-dasharray=\&quot;5 5\&quot; fill=\&quot;none\&quot;/&gt;&lt;circle cx=\&quot;28\&quot; cy=\&quot;56\&quot; r=\&quot;6\&quot; fill=\&quot;#9a4d3e\&quot;/&gt;&lt;circle cx=\&quot;91\&quot; cy=\&quot;40\&quot; r=\&quot;6\&quot; fill=\&quot;#316b64\&quot;/&gt;&lt;/svg&gt;&quot;], [&quot;لوح طيني&quot;, &quot;علامات من بلاد الرافدين&quot;, &quot;tablet&quot;, &quot;&lt;svg viewBox=\&quot;0 0 120 90\&quot; role=\&quot;img\&quot; aria-label=\&quot;رسم تعليمي مبسط\&quot;&gt;&lt;rect x=\&quot;22\&quot; y=\&quot;12\&quot; width=\&quot;76\&quot; height=\&quot;64\&quot; rx=\&quot;10\&quot; fill=\&quot;#b9804c\&quot;/&gt;&lt;path d=\&quot;M35 28l12 8-12 8m22-16 12 8-12 8m-22 8 12 8-12 8m22-16 12 8-12 8\&quot; stroke=\&quot;#52331d\&quot; stroke-width=\&quot;4\&quot; fill=\&quot;none\&quot;/&gt;&lt;/svg&gt;&quot;], [&quot;كتاب مطبوع&quot;, &quot;صفحات من عصر الطباعة&quot;, &quot;book&quot;, &quot;&lt;svg viewBox=\&quot;0 0 120 90\&quot; role=\&quot;img\&quot; aria-label=\&quot;رسم تعليمي مبسط\&quot;&gt;&lt;path d=\&quot;M10 20Q35 9 60 25Q85 9 110 20V70Q85 59 60 75Q35 59 10 70Z\&quot; fill=\&quot;#f3dbac\&quot; stroke=\&quot;#ad8b50\&quot; stroke-width=\&quot;3\&quot;/&gt;&lt;path d=\&quot;M60 25V75M22 34h26m-26 12h26m24-12h26m-26 12h26\&quot; stroke=\&quot;#806444\&quot; stroke-width=\&quot;3\&quot;/&gt;&lt;/svg&gt;&quot;]], &quot;evidence&quot;: 0, &quot;inference&quot;: &quot;كيف تساعد الخريطة في التحقق من الهجرة؟&quot;, &quot;options&quot;: [&quot;تحدد مسار الانتقال بين مكانين&quot;, &quot;تثبت لون الحبر&quot;, &quot;تحدد عدد الكتب&quot;], &quot;answer&quot;: 0, &quot;explain&quot;: &quot;الخريطة تساعد على فهم المسار، أما التاريخ فيحتاج سجلًا زمنيًا.&quot;, &quot;order&quot;: [&quot;الهجرة 622م&quot;, &quot;فتح مكة 630م&quot;, &quot;بداية الوحي 610م&quot;], &quot;correct&quot;: [&quot;فتح مكة 630م&quot;, &quot;الهجرة 622م&quot;, &quot;بداية الوحي 610م&quot;]}, {&quot;name&quot;: &quot;تاريخ الوطن&quot;, &quot;icon&quot;: &quot;◆&quot;, &quot;color&quot;: &quot;#8bc49a&quot;, &quot;mission&quot;: &quot;تريد أمينة الأرشيف توثيق توحيد المملكة لا بداية الدولة الأولى. اختاري السجل.&quot;, &quot;cards&quot;: [[&quot;سجل التأسيس&quot;, &quot;الدرعية • 1727م&quot;, &quot;fort&quot;, &quot;&lt;svg viewBox=\&quot;0 0 120 90\&quot; role=\&quot;img\&quot; aria-label=\&quot;رسم تعليمي مبسط\&quot;&gt;&lt;path d=\&quot;M12 74V30h12V18h13v12h46V18h13v12h12v44Z\&quot; fill=\&quot;#c99559\&quot;/&gt;&lt;path d=\&quot;M50 74V52q10-15 20 0v22\&quot; fill=\&quot;#56402c\&quot;/&gt;&lt;path d=\&quot;M37 42h8m30 0h8\&quot; stroke=\&quot;#56402c\&quot; stroke-width=\&quot;5\&quot;/&gt;&lt;/svg&gt;&quot;], [&quot;سجل التوحيد&quot;, &quot;المملكة العربية السعودية • 1932م&quot;, &quot;flag&quot;, &quot;&lt;svg viewBox=\&quot;0 0 120 90\&quot; role=\&quot;img\&quot; aria-label=\&quot;رسم تعليمي مبسط\&quot;&gt;&lt;rect x=\&quot;18\&quot; y=\&quot;12\&quot; width=\&quot;88\&quot; height=\&quot;52\&quot; rx=\&quot;4\&quot; fill=\&quot;#287b61\&quot;/&gt;&lt;path d=\&quot;M18 12v68M38 37h48\&quot; stroke=\&quot;#e4eedf\&quot; stroke-width=\&quot;3\&quot;/&gt;&lt;/svg&gt;&quot;], [&quot;سجل الفضاء&quot;, &quot;رحلة فضائية • 1985م&quot;, &quot;computer&quot;, &quot;&lt;svg viewBox=\&quot;0 0 120 90\&quot; role=\&quot;img\&quot; aria-label=\&quot;رسم تعليمي مبسط\&quot;&gt;&lt;rect x=\&quot;13\&quot; y=\&quot;12\&quot; width=\&quot;94\&quot; height=\&quot;55\&quot; rx=\&quot;6\&quot; fill=\&quot;#547790\&quot; stroke=\&quot;#a8d6dd\&quot; stroke-width=\&quot;3\&quot;/&gt;&lt;path d=\&quot;M30 28h60m-60 12h40m-10 27v12m-24 0h48\&quot; stroke=\&quot;#ddf1ef\&quot; stroke-width=\&quot;4\&quot;/&gt;&lt;/svg&gt;&quot;]], &quot;evidence&quot;: 1, &quot;inference&quot;: &quot;أي تفسير يميز التوحيد عن التأسيس؟&quot;, &quot;options&quot;: [&quot;التأسيس عام 1932&quot;, &quot;التوحيد حدث مستقل عام 1932&quot;, &quot;هما اسم لرحلة فضائية&quot;], &quot;answer&quot;: 1, &quot;explain&quot;: &quot;التأسيس عام 1727 والتوحيد عام 1932؛ لكل حدث سياقه.&quot;, &quot;order&quot;: [&quot;رحلة سلطان بن سلمان 1985م&quot;, &quot;التأسيس 1727م&quot;, &quot;التوحيد 1932م&quot;], &quot;correct&quot;: [&quot;رحلة سلطان بن سلمان 1985م&quot;, &quot;التوحيد 1932م&quot;, &quot;التأسيس 1727م&quot;]}, {&quot;name&quot;: &quot;المعرفة الحديثة&quot;, &quot;icon&quot;: &quot;◈&quot;, &quot;color&quot;: &quot;#99aaf5&quot;, &quot;mission&quot;: &quot;تريد المحققة معالجة نص رقمي. اختاري الأداة المناسبة.&quot;, &quot;cards&quot;: [[&quot;حاسوب&quot;, &quot;معالجة رقمية&quot;, &quot;computer&quot;, &quot;&lt;svg viewBox=\&quot;0 0 120 90\&quot; role=\&quot;img\&quot; aria-label=\&quot;رسم تعليمي مبسط\&quot;&gt;&lt;rect x=\&quot;13\&quot; y=\&quot;12\&quot; width=\&quot;94\&quot; height=\&quot;55\&quot; rx=\&quot;6\&quot; fill=\&quot;#547790\&quot; stroke=\&quot;#a8d6dd\&quot; stroke-width=\&quot;3\&quot;/&gt;&lt;path d=\&quot;M30 28h60m-60 12h40m-10 27v12m-24 0h48\&quot; stroke=\&quot;#ddf1ef\&quot; stroke-width=\&quot;4\&quot;/&gt;&lt;/svg&gt;&quot;], [&quot;كتاب مطبوع&quot;, &quot;نسخ متعددة من نص واحد&quot;, &quot;book&quot;, &quot;&lt;svg viewBox=\&quot;0 0 120 90\&quot; role=\&quot;img\&quot; aria-label=\&quot;رسم تعليمي مبسط\&quot;&gt;&lt;path d=\&quot;M10 20Q35 9 60 25Q85 9 110 20V70Q85 59 60 75Q35 59 10 70Z\&quot; fill=\&quot;#f3dbac\&quot; stroke=\&quot;#ad8b50\&quot; stroke-width=\&quot;3\&quot;/&gt;&lt;path d=\&quot;M60 25V75M22 34h26m-26 12h26m24-12h26m-26 12h26\&quot; stroke=\&quot;#806444\&quot; stroke-width=\&quot;3\&quot;/&gt;&lt;/svg&gt;&quot;], [&quot;لوح طيني&quot;, &quot;كتابة يدوية على الطين&quot;, &quot;tablet&quot;, &quot;&lt;svg viewBox=\&quot;0 0 120 90\&quot; role=\&quot;img\&quot; aria-label=\&quot;رسم تعليمي مبسط\&quot;&gt;&lt;rect x=\&quot;22\&quot; y=\&quot;12\&quot; width=\&quot;76\&quot; height=\&quot;64\&quot; rx=\&quot;10\&quot; fill=\&quot;#b9804c\&quot;/&gt;&lt;path d=\&quot;M35 28l12 8-12 8m22-16 12 8-12 8m-22 8 12 8-12 8m22-16 12 8-12 8\&quot; stroke=\&quot;#52331d\&quot; stroke-width=\&quot;4\&quot; fill=\&quot;none\&quot;/&gt;&lt;/svg&gt;&quot;]], &quot;evidence&quot;: 0, &quot;inference&quot;: &quot;ما الفرق بين الحاسوب والكتاب المطبوع؟&quot;, &quot;options&quot;: [&quot;الحاسوب يعالج المعلومات رقميًا&quot;, &quot;الكتاب يعالج البيانات إلكترونيًا&quot;, &quot;كلاهما لوح طيني&quot;], &quot;answer&quot;: 0, &quot;explain&quot;: &quot;الحاسوب يعالج المعلومات رقميًا، والكتاب المطبوع ينقل النص على الورق.&quot;, &quot;order&quot;: [&quot;الإنترنت&quot;, &quot;الكتابة المسمارية&quot;, &quot;الحاسوب الإلكتروني&quot;], &quot;correct&quot;: [&quot;الكتابة المسمارية&quot;, &quot;الحاسوب الإلكتروني&quot;, &quot;الإنترنت&quot;]}];const activeCases=()=&gt;route?routeCases:cases;function shuffle(a){for(let i=a.length-1;i&gt;0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}const audits=[[&quot;سجل يزعم أن الحاسوب سبق الكتابة المسمارية. اختاري دليلين يكشفان الخطأ.&quot;, [&quot;لوح مسماري من العصور القديمة&quot;, &quot;سجل ظهور الحاسوب الإلكتروني في القرن العشرين&quot;, &quot;صورة حديثة لنهر&quot;, &quot;لون غلاف كتاب&quot;], [0, 1], &quot;اللوح يثبت الكتابة القديمة، وتاريخ الحاسوب يثبت أنه أحدث بكثير.&quot;], [&quot;سجل يزعم أن فتح مكة سبق الهجرة. اختاري دليلين للتحقق.&quot;, [&quot;سجل الهجرة سنة 622م&quot;, &quot;سجل فتح مكة سنة 630م&quot;, &quot;رسم زخرفي بلا تاريخ&quot;, &quot;وصف المناخ&quot;], [0, 1], &quot;مقارنة تاريخ الهجرة بتاريخ فتح مكة تكشف أن الهجرة أسبق.&quot;], [&quot;سجل يخلط بين تأسيس الدولة السعودية الأولى وتوحيد المملكة. اختاري الدليلين الحاسمين.&quot;, [&quot;سجل التأسيس 1727م&quot;, &quot;إعلان التوحيد 1932م&quot;, &quot;رسم نخلة بلا تاريخ&quot;, &quot;بطاقة طقس&quot;], [0, 1], &quot;التاريخان يشيران إلى حدثين مختلفين، لا إلى حدث واحد.&quot;], [&quot;سجل يزعم أن الإنترنت سبق الطباعة بالحروف المتحركة في أوروبا. اختاري دليلين للتحقق.&quot;, [&quot;كتاب أوروبي مطبوع في القرن الخامس عشر&quot;, &quot;سجل شبكات الإنترنت في القرن العشرين&quot;, &quot;رسم نافذة&quot;, &quot;لون الحبر&quot;], [0, 1], &quot;الطباعة الأوروبية أسبق بقرون من الإنترنت.&quot;]];const alternative=[
+[&quot;سجل يزعم أن الطباعة سبقت الكتابة على الطين. اختاري دليلين لتصحيح السجل.&quot;,[&quot;لوح مسماري قديم&quot;,&quot;كتاب مطبوع أوروبي من القرن الخامس عشر&quot;,&quot;صورة نهر&quot;,&quot;زخرفة حديثة&quot;],[0,1],&quot;اللوح أقدم من الكتاب المطبوع بقرون طويلة.&quot;],
+[&quot;سجل يزعم أن بداية الوحي جاءت بعد الهجرة. اختاري دليلين.&quot;,[&quot;بداية الوحي نحو 610م&quot;,&quot;الهجرة 622م&quot;,&quot;لون الخريطة&quot;,&quot;رسم جبل بلا تاريخ&quot;],[0,1],&quot;بداية الوحي سبقت الهجرة.&quot;],
+[&quot;سجل يزعم أن رحلة سلطان بن سلمان سبقت توحيد المملكة. اختاري دليلين.&quot;,[&quot;إعلان التوحيد 1932م&quot;,&quot;رحلة سلطان بن سلمان 1985م&quot;,&quot;صورة نخلة&quot;,&quot;رسم صحراء&quot;],[0,1],&quot;توحيد المملكة سبق الرحلة الفضائية.&quot;],
+[&quot;سجل يزعم أن الحاسوب الإلكتروني سبق الطباعة الأوروبية بالحروف المتحركة. اختاري دليلين.&quot;,[&quot;الطباعة الأوروبية في القرن الخامس عشر&quot;,&quot;الحاسوب الإلكتروني في القرن العشرين&quot;,&quot;لون الحبر&quot;,&quot;صورة مكتب&quot;],[0,1],&quot;الطباعة أقدم من الحاسوب الإلكتروني.&quot;]];let route=0;const audit=()=&gt; (route?alternative:audits)[Math.floor(step/4)];const $=id=&gt;document.getElementById(id),key='timegame-v10';let step=0,points=0,locked=false,picked=[],skills=[0,0,0,0];function persist(){try{localStorage.setItem(key,JSON.stringify({step,points,locked,skills,route}))}catch(e){}}function map(){ $('map').innerHTML=cases.map((c,j)=&gt;`&lt;div class=&quot;gate ${j&lt;Math.floor((step+Number(locked))/4)?'done':j===Math.floor(step/4)?'active':''}&quot;&gt;&lt;span style=&quot;color:${c.color}&quot;&gt;${c.icon}&lt;/span&gt;${c.name}&lt;/div&gt;`).join('');$('score').textContent=`النقاط: ${points} / 160`;$('keys').textContent=`المفاتيح: ${Math.min(4,Math.floor((step+Number(locked))/4))} / 4`;$('progress').value=Math.min(16,step+Number(locked))}function button(txt,fn){let b=document.createElement('button');b.textContent=txt;b.onclick=fn;return b}const sources=[[{&quot;label&quot;: &quot;المتحف البريطاني — Origins of Writing&quot;, &quot;url&quot;: &quot;https://www.britishmuseum.org/sites/default/files/2019-11/Origins-of-writing-support-notes-for-teachers_final.pdf&quot;}], [{&quot;label&quot;: &quot;Oxford Academic — Islam 622–1300&quot;, &quot;url&quot;: &quot;https://doi.org/10.1093/oso/9780195118599.003.0006&quot;}], [{&quot;label&quot;: &quot;سعوديبيديا — تاريخ المملكة العربية السعودية&quot;, &quot;url&quot;: &quot;https://saudipedia.com/تاريخ-المملكة-العربية-السعودية&quot;}, {&quot;label&quot;: &quot;NASA — STS-51G&quot;, &quot;url&quot;: &quot;https://www.nasa.gov/mission/sts-51G/&quot;}], [{&quot;label&quot;: &quot;University of Chicago Library — A Short History of Printing&quot;, &quot;url&quot;: &quot;https://www.lib.uchicago.edu/collex/exhibits/a-pressing-call-500-years-of-women-printing/a-short-history-of-printing/&quot;}, {&quot;label&quot;: &quot;Computer History Museum — Computers&quot;, &quot;url&quot;: &quot;https://www.computerhistory.org/timeline/computers/&quot;}, {&quot;label&quot;: &quot;Computer History Museum — Networking &amp; The Web&quot;, &quot;url&quot;: &quot;https://www.computerhistory.org/timeline/networking-the-web/&quot;}]];function finish(ok,msg,buttons,chosen){if(locked)return;locked=true;if(ok){points+=10;skills[step%4]++;}buttons.forEach(b=&gt;b.disabled=true);if(chosen)chosen.classList.add(ok?'ok':'bad');$('feedback').textContent=(ok?'أحسنتِ! ':'راجعي الدليل: ')+msg;let sourceBox=document.createElement('div');sourceBox.className='archive-record';sourceBox.append('مصادر للتحقق: ');for(const item of sources[Math.floor(step/4)]){let link=document.createElement('a');link.href=item.url;link.target='_blank';link.rel='noopener noreferrer';link.textContent=item.label;link.style.color='#f4d6a0';sourceBox.append(link,document.createElement('br'))}$('choices').append(sourceBox);$('next').hidden=false;map();persist();if(step%4===3){let record=document.createElement('div');record.className='archive-record';record.textContent='ختم الأرشيف '+(Math.floor(step/4)+1)+' من 4 — '+(ok?'تم توثيق السجل بدليلين صحيحين.':'تم فتح السجل للمراجعة؛ اقرئي التصحيح قبل المتابعة.');$('choices').append(record)}if(!ok){let r=document.createElement('div');r.className='remedy';r.innerHTML='&lt;strong&gt;محطة مراجعة: ما الذي يجعل الدليل مقنعًا؟&lt;/strong&gt;';let a=button('ارتباطه بالسؤال أو بتاريخ الحدث',()=&gt;{r.textContent='صحيح! انتقلي إلى المهمة التالية. لا تتغير نقاط المحاولة الأولى.';$('next').hidden=false});let b=button('لونه أو شكله الجميل فقط',()=&gt;{b.disabled=true;b.textContent='راجعي: الشكل وحده لا يثبت الادعاء'});r.append(a,b);$('choices').append(r);$('next').hidden=true}}function render(){locked=false;picked=[];map();$('play').hidden=false;$('choices').replaceChildren();$('choices').className='';$('feedback').textContent='';$('next').hidden=true;refreshExtras();if(step===16){$('scene').innerHTML='';$('journal').textContent='أصبحت السجلات متاحة للزوار. بقي قرارك: هل تكفي الأدلة أم يلزم مراجعة؟';$('route').disabled=false;$('stage').textContent='الأرشيف مكتمل';$('title').textContent='تم إصلاح البوابات الأربع!';$('prompt').textContent=`أجبتِ عن ${points/10} من 16 تحديًا بشكل صحيح. راجعي الأدلة وأعيدي الجولة لتحسين النتيجة.`;let r=document.createElement(&quot;div&quot;);r.className=&quot;selected&quot;;r.textContent=[&quot;فحص الأثر&quot;,&quot;الاستنتاج&quot;,&quot;الترتيب&quot;,&quot;تدقيق السجل&quot;].map((x,j)=&gt;x+&quot;: &quot;+skills[j]+&quot;/4&quot;).join(&quot; • &quot;);$(&quot;choices&quot;).append(r);let verdict=document.createElement('div');verdict.className='archive-record';let weak=skills.indexOf(Math.min(...skills));verdict.textContent=points===160?'وسام المحققة الدقيقة: كل السجلات موثقة من المحاولة الأولى.':'خطة التحقيق التالية: ركزي على '+['تمييز الأثر','ربط الدليل بالمعنى','اتجاه الخط الزمني','مقارنة دليلين'][weak]+'؛ إكمال البوابات لا يعني إتقان جميع الأدلة.';$('choices').append(verdict);let replay=button(&quot;جرّبي ملف التحقيق الآخر&quot;,()=&gt;{route=1-route;$(&quot;route&quot;).value=String(route);step=points=0;skills=[0,0,0,0];locked=false;persist();render()});$(&quot;choices&quot;).append(replay);finalMission();return}$('route').disabled=true;let c=activeCases()[Math.floor(step/4)],m=step%4;$('scene').innerHTML=scenery[Math.floor(step/4)];$('journal').textContent=['استلام البلاغ: حددي الأثر الذي ينتمي إلى السجل.','تحليل الدليل: اربطي الأثر بمعناه.','إعادة البناء: رتبي الشواهد لتستعيدي تسلسل السجل.','قرار المحققة: قارني دليلين قبل ختم السجل.'][m];$('guide').textContent=route?['بلاغ المعرض: تحققي من كيفية نسخ السجلات قبل اعتمادها.','أبلغت أمينة الأرشيف عن خريطة ناقصة؛ أعيدي بناء المسار.','وصل سجلان متعارضان عن الوطن؛ افصلي بين الحدثين.','راجعي أدوات نقل المعرفة قبل افتتاح المعرض.'][Math.floor(step/4)]:['وصلت رسالة من أمينة الأرشيف: أعيدي دليل الكتابة إلى السجل.','استعدنا أول سجل. تحققي من مسار الهجرة وتواريخ الأحداث.','أصبح سجل الوطن مهددًا بالخلط؛ ميزي بين التأسيس والتوحيد.','المفتاح الأخير يحمي سجل انتقال المعرفة.'][Math.floor(step/4)];$('stage').textContent=`البوابة ${Math.floor(step/4)+1} • التحدي ${step+1} / 16`;$('title').textContent=c.name+' — '+['فحص الأثر','استنتاج المعنى','إعادة بناء الخط الزمني','تدقيق السجل'][m];$('prompt').textContent=[c.mission,c.inference,(route&amp;&amp;[1,2].includes(Math.floor(step/4))?'رتبي الأحداث من الأحدث إلى الأقدم. يمكنك التراجع قبل التأكيد.':'اضغطي الأحداث من الأقدم إلى الأحدث. يمكنك التراجع قبل التأكيد.'),audit()[0]][m];let el=$('choices');if(m===0){el.className='grid';let bs=c.cards.map((a,j)=&gt;{let b=button('',()=&gt;finish(j===c.evidence,`الدليل المناسب: ${c.cards[c.evidence][0]}. ${c.explain}`,bs,b));b.className='evidence';b.innerHTML=a[3]+'&lt;strong&gt;'+a[0]+'&lt;/strong&gt;&lt;small&gt;'+a[1]+'&lt;/small&gt;';return b});el.append(...shuffle([...bs]))}else if(m===1){el.className='stack';let bs=c.options.map((a,j)=&gt;{let b=button(a,()=&gt;finish(j===c.answer,c.options[c.answer]+'. '+c.explain,bs,b));return b});el.append(...shuffle([...bs]))}else if(m===2){let line=document.createElement('div');line.className='selected';let row=document.createElement('div');row.className='stack';let bs=c.order.map(a=&gt;{let b=button(a,()=&gt;{picked.push(a);b.disabled=true;update()});return b});let undo=button('تراجع',()=&gt;{let a=picked.pop();bs[c.order.indexOf(a)].disabled=false;update()});undo.className='sub';let check=button('تأكيد الترتيب',()=&gt;finish(picked.join('|')===c.correct.join('|'),'الترتيب الصحيح: '+c.correct.join(' ← '),[...bs,undo,check]));function update(){line.textContent=picked.length?picked.join(' ← '):'الخط الزمني فارغ';undo.disabled=!picked.length;check.disabled=picked.length!==c.order.length}row.append(...shuffle([...bs]));el.append(line,row,undo,check);update()}else{let a=audit(), chosen=new Set();let row=document.createElement('div');row.className='stack';let ids=shuffle([0,1,2,3]);let bs=ids.map(j=&gt;{let b=button(a[1][j],()=&gt;{if(chosen.has(j))chosen.delete(j);else if(chosen.size&lt;2)chosen.add(j);b.classList.toggle('ok',chosen.has(j));b.setAttribute('aria-pressed',String(chosen.has(j)));check.disabled=chosen.size!==2});b.className='sub';b.setAttribute('aria-pressed','false');return b});let check=button('اعتماد الدليلين',()=&gt;finish(a[2].every(j=&gt;chosen.has(j)),a[3],[...bs,check]));check.disabled=true;row.append(...bs);el.append(row,check)}}$('next').onclick=()=&gt;{if(!locked)return;step++;locked=false;persist();render()};$('start').onclick=()=&gt;{if(!$('play').hidden)return;route=Number($('route').value);try{let s=JSON.parse(localStorage.getItem(key));if(s&amp;&amp;Number.isInteger(s.step)&amp;&amp;s.step&gt;=0&amp;&amp;s.step&lt;=16&amp;&amp;Number.isInteger(s.points)&amp;&amp;s.points&gt;=0&amp;&amp;s.points%10===0&amp;&amp;typeof s.locked==='boolean'&amp;&amp;s.points&lt;=Math.min(16,s.step+Number(s.locked))*10){route=s.route===1?1:0;$('route').value=String(route);step=Math.min(16,s.step+Number(s.locked));points=s.points;skills=Array.isArray(s.skills)&amp;&amp;s.skills.length===4?s.skills:[0,0,0,0]}}catch(e){}render()};$('reset').onclick=()=&gt;{if((step||locked)&amp;&amp;!confirm('بدء جولة جديدة؟'))return;route=Number($('route').value);step=points=0;skills=[0,0,0,0];locked=false;persist();render()};
+const notebook = document.createElement('section'); notebook.innerHTML='&lt;h2&gt;حقيبة الأدلة&lt;/h2&gt;&lt;p&gt;تظهر بطاقات السجلات المكتملة هنا للمراجعة.&lt;/p&gt;&lt;div id=&quot;bag&quot;&gt;&lt;/div&gt;'; document.querySelector('main').append(notebook);
+const hintBox=document.createElement('div'); hintBox.className='archive-record'; hintBox.innerHTML='&lt;button id=&quot;hintBtn&quot; class=&quot;sub&quot;&gt;تلميح متدرج&lt;/button&gt;&lt;p id=&quot;hintText&quot; aria-live=&quot;polite&quot;&gt;&lt;/p&gt;'; $('play').insertBefore(hintBox,$('choices'));
+let hintLevel=0;
+function refreshExtras(){const n=Math.min(4,Math.floor(step/4));$('bag').replaceChildren();for(let k=0;k&lt;n;k++){let c=activeCases()[k], d=document.createElement('details');d.className='archive-record';let h=document.createElement('summary');h.textContent=c.name+' — سجل المراجعة';let t=document.createElement('p');t.textContent=c.cards[c.evidence][0]+' • '+c.explain+' • '+c.correct.join(' ← ');d.append(h,t);$('bag').append(d)}if(!n)$('bag').textContent='لم تكتمل بوابة بعد.';hintLevel=0;$('hintText').textContent='';hintBox.hidden=step===16;}
+$('hintBtn').onclick=()=&gt;{if(step&gt;=16||locked)return;let m=step%4;hintLevel++;$('hintText').textContent=hintLevel===1?['اقرئي عنوان الأثر ووصفه قبل الاختيار.','ابحثي عن وظيفة الدليل لا شكله.','قارني التواريخ أو العصور قبل ترتيب البطاقات.','اختاري دليلين يرتبطان بالادعاء مباشرة.'][m]:['استبعدي الأدوات التي تنتمي إلى زمن أو وظيفة مختلفة.','استبعدي التفسير الذي لا يمكن استخلاصه من الدليل.','ابدئي بالطرف المطلوب في السؤال: الأقدم أو الأحدث.','استبعدي البطاقات الزخرفية التي لا تحمل معلومة زمنية.'][m];};
+function finalMission(){let d=document.createElement('div');d.className='archive-record';d.innerHTML='&lt;h3&gt;المهمة الختامية: قرار افتتاح المعرض&lt;/h3&gt;&lt;p&gt;رتبي أربع شواهد من الأقدم إلى الأحدث ثم اختاري سبب اعتمادها. هذه مهمة إضافية للتدريب لا تغير نقاط الجولة.&lt;/p&gt;';let list=['توحيد المملكة 1932م','الكتابة المسمارية','رحلة سلطان بن سلمان 1985م','الهجرة 622م'], correct=[list[1],list[3],list[0],list[2]], selected=[];let out=document.createElement('p'), row=document.createElement('div');row.className='stack';let bs=list.map(x=&gt;button(x,()=&gt;{selected.push(x);bs[list.indexOf(x)].disabled=true;out.textContent=selected.join(' ← ');check.disabled=selected.length!==4}));let undo=button('تراجع',()=&gt;{if(selected.length){bs[list.indexOf(selected.pop())].disabled=false;out.textContent=selected.join(' ← ');check.disabled=true}});let check=button('تحقق من التسلسل',()=&gt;{if(selected.join('|')!==correct.join('|')){out.textContent='راجعي التواريخ وحاولي مرة أخرى.';return}bs.forEach(b=&gt;b.disabled=true);undo.disabled=check.disabled=true;out.textContent='التسلسل صحيح. ما سبب اعتماد السجل؟';let a=button('لأن الأدلة متسقة زمنيًا ومرتبطة بالحدث',()=&gt;{a.disabled=b.disabled=true;out.textContent='أحسنتِ! المعرض جاهز بعد التحقق من التسلسل والأدلة.'});let b=button('لأن ألوان البطاقات متشابهة',()=&gt;{out.textContent='اللون لا يثبت التسلسل؛ حاولي مجددًا.'});d.append(a,b)});check.disabled=true;row.append(...bs);d.append(row,out,undo,check);$('choices').append(d)}
+
+map();refreshExtras();&lt;/script&gt;&lt;/html&gt;" title="رحلة التاريخ الزمنية — اللعبة التفاعلية"></iframe>
+<p class="muted-note">يُحفظ تقدم الجولة محليًا إذا سمح المتصفح بذلك. لا تُرسل اللعبة أسماء الطالبات أو نتائجهن إلى خادم.</p>
+</section>
+<!-- ══════════ SECTION: PLAN ══════════ -->
+<section aria-labelledby="plan-title" class="section reveal" id="plan">
+<div class="section-head">
+<div aria-hidden="true" class="section-icon ic-purple">📋</div>
+<h2 class="section-title" id="plan-title">معلومات المشروع</h2>
+</div>
+<div class="info-grid">
+<div class="info-card"><div class="info-label">الجهة المنظِّمة</div><div class="info-val">وزارة التعليم + Savvy Games</div></div>
+<div class="info-card"><div class="info-label">الفئة التعليمية للمشروع</div><div class="info-val">الصف الرابع – السادس</div></div>
+<div class="info-card"><div class="info-label">حجم الفريق</div><div class="info-val">حسب التعميم المعتمد</div></div>
+<div class="info-card"><div class="info-label">المادة المختارة</div><div class="info-val">التاريخ</div></div>
+<div class="info-card"><div class="info-label">نوع المشاركة</div><div class="info-val">نموذج مدرسي تجريبي</div></div>
+<div class="info-card"><div class="info-label">نوع اللعبة</div><div class="info-val">تعليمية تفاعلية</div></div>
+</div>
+</section>
+<!-- ══════════ SECTION: TIMELINE ══════════ -->
+<section aria-labelledby="tl-title" class="section reveal" id="timeline">
+<div class="section-head">
+<div aria-hidden="true" class="section-icon ic-gold">📅</div>
+<h2 class="section-title" id="tl-title">مراحل تنفيذ الخطة</h2>
+</div>
+<div class="card">
+<div class="timeline" role="list">
+<div class="tl-item" role="listitem">
+<div class="tl-date">أسبوع ١<br/>أكتوبر</div>
+<div class="tl-spine"><div class="tl-dot"></div><div class="tl-line"></div></div>
+<div class="tl-body">
+<div class="tl-title">🔍 فهم المسابقة وتشكيل الفريق</div>
+<div class="tl-desc">قراءة الإعلان بالتفصيل · تحديد المادة (التاريخ) · اختيار أعضاء الفريق وفق التعميم · توزيع الأدوار</div>
+</div>
+</div>
+<div class="tl-item" role="listitem">
+<div class="tl-date">أسبوع ٢<br/>أكتوبر</div>
+<div class="tl-spine"><div class="tl-dot"></div><div class="tl-line"></div></div>
+<div class="tl-body">
+<div class="tl-title">💡 تطوير فكرة اللعبة</div>
+<div class="tl-desc">توليد أفكار إبداعية · اختيار فكرة "رحلة التاريخ الزمنية" · رسم المسار التعليمي وتحديد الحقب</div>
+</div>
+</div>
+<div class="tl-item" role="listitem">
+<div class="tl-date">أسبوع ٣–٤<br/>نوفمبر</div>
+<div class="tl-spine"><div class="tl-dot"></div><div class="tl-line"></div></div>
+<div class="tl-body">
+<div class="tl-title">🎨 تصميم اللعبة والمحتوى</div>
+<div class="tl-desc">إعداد بنك الأسئلة · رسم خريطة اللعبة · تصميم شخصية الرحّالة · بناء النماذج الورقية الأولى</div>
+</div>
+</div>
+<div class="tl-item" role="listitem">
+<div class="tl-date">أسبوع ٥–٦<br/>نوفمبر</div>
+<div class="tl-spine"><div class="tl-dot"></div><div class="tl-line"></div></div>
+<div class="tl-body">
+<div class="tl-title">🧪 الاختبار والتحسين</div>
+<div class="tl-desc">تجريب اللعبة مع طالبات أخريات · جمع التغذية الراجعة · تعديل الأسئلة والمستويات</div>
+</div>
+</div>
+<div class="tl-item" role="listitem">
+<div class="tl-date">أسبوع ٧<br/>ديسمبر</div>
+<div class="tl-spine"><div class="tl-dot"></div><div class="tl-line"></div></div>
+<div class="tl-body">
+<div class="tl-title">📊 إعداد عرض PowerPoint</div>
+<div class="tl-desc">توثيق رحلة التطوير · تحضير النموذج النهائي · التدرب على العرض أمام المحكّمين</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ══════════ SECTION: TEAM ══════════ -->
+<section aria-labelledby="team-title" class="section reveal" id="team">
+<div class="section-head">
+<div aria-hidden="true" class="section-icon ic-blue">👥</div>
+<h2 class="section-title" id="team-title">تشكيل الفريق وتوزيع الأدوار</h2>
+</div>
+<div class="tbl-wrap">
+<table>
+<thead>
+<tr>
+<th scope="col">م</th>
+<th scope="col">الدور</th>
+<th scope="col">المهمة الرئيسية</th>
+<th scope="col">الصفة</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>١</td>
+<td><strong>قائد الفريق</strong></td>
+<td>تنسيق العمل وتوزيع المهام ومتابعة الجدول</td>
+<td><span class="badge badge-purple">منسّق</span></td>
+</tr>
+<tr>
+<td>٢</td>
+<td><strong>مصمم اللعبة</strong></td>
+<td>رسم خرائط اللعبة وتصميم الشخصيات والواجهات</td>
+<td><span class="badge badge-pink">مبدع</span></td>
+</tr>
+<tr>
+<td>٣</td>
+<td><strong>باحث المحتوى</strong></td>
+<td>إعداد الأسئلة التاريخية والتحقق من صحتها</td>
+<td><span class="badge badge-gold">مرجع</span></td>
+</tr>
+<tr>
+<td>٤</td>
+<td><strong>منسق العرض</strong></td>
+<td>إعداد شرائح PowerPoint وتوثيق رحلة التطوير</td>
+<td><span class="badge badge-green">موثّق</span></td>
+</tr>
+<tr>
+<td>٥</td>
+<td><strong>مختبر الجودة</strong></td>
+<td>تجربة اللعبة مع الزملاء وجمع التغذية الراجعة</td>
+<td><span class="badge badge-purple">محلّل</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<!-- ══════════ SECTION: WEEKLY PLAN ══════════ -->
+<section aria-labelledby="weekly-title" class="section reveal" id="weekly">
+<div class="section-head">
+<div aria-hidden="true" class="section-icon ic-green">📆</div>
+<h2 class="section-title" id="weekly-title">خطة العمل الأسبوعية</h2>
+</div>
+<div class="tbl-wrap">
+<table>
+<thead>
+<tr>
+<th scope="col">الأسبوع</th>
+<th scope="col">الهدف</th>
+<th scope="col">المخرج</th>
+<th scope="col">المسؤول</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>١</td>
+<td>تحليل المسابقة وتشكيل الفريق</td>
+<td>ملف توزيع الأدوار</td>
+<td><span class="badge badge-purple">القائد</span></td>
+</tr>
+<tr>
+<td>٢</td>
+<td>توليد الأفكار واختيار الفكرة النهائية</td>
+<td>وثيقة فكرة اللعبة</td>
+<td><span class="badge badge-pink">المصمم</span></td>
+</tr>
+<tr>
+<td>٣</td>
+<td>تصميم الخريطة والشخصيات</td>
+<td>مخطط بصري للعبة</td>
+<td><span class="badge badge-pink">المصمم</span></td>
+</tr>
+<tr>
+<td>٤</td>
+<td>إعداد بنك التحديات التعليمية</td>
+<td>ملف الأسئلة مراجَع</td>
+<td><span class="badge badge-gold">الباحث</span></td>
+</tr>
+<tr>
+<td>٥</td>
+<td>بناء النموذج الأولي وتجربته</td>
+<td>نسخة تجريبية</td>
+<td><span class="badge badge-purple">الكل</span></td>
+</tr>
+<tr>
+<td>٦</td>
+<td>التعديل بناءً على التغذية الراجعة</td>
+<td>نسخة نهائية</td>
+<td><span class="badge badge-green">المختبر</span></td>
+</tr>
+<tr>
+<td>٧</td>
+<td>إعداد العرض والتدريب عليه</td>
+<td>عرض PowerPoint جاهز</td>
+<td><span class="badge badge-green">المنسق</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<!-- ══════════ SECTION: GAME ══════════ -->
+<!-- ══════════ SECTION: PPT CHECKLIST ══════════ -->
+<section aria-labelledby="ppt-title" class="section reveal" id="ppt">
+<div class="section-head">
+<div aria-hidden="true" class="section-icon ic-purple">📊</div>
+<h2 class="section-title" id="ppt-title">مكونات عرض PowerPoint</h2>
+</div>
+<div class="checklist" role="list">
+<div class="check-item" role="listitem">
+<div aria-hidden="true" class="check-num">١</div>
+<div class="check-text"><strong>صفحة الغلاف</strong>اسم اللعبة + شعار الفريق + أسماء الأعضاء + تاريخ التقديم</div>
+</div>
+<div class="check-item" role="listitem">
+<div aria-hidden="true" class="check-num">٢</div>
+<div class="check-text"><strong>الفكرة والهدف التعليمي</strong>شرح فكرة "رحلة التاريخ الزمنية" والكفايات التي تنمّيها</div>
+</div>
+<div class="check-item" role="listitem">
+<div aria-hidden="true" class="check-num">٣</div>
+<div class="check-text"><strong>ميزات اللعبة</strong>البوابات الأربع · نظام النقاط · مفاتيح الزمن · ألغاز الترتيب</div>
+</div>
+<div class="check-item" role="listitem">
+<div aria-hidden="true" class="check-num">٤</div>
+<div class="check-text"><strong>رحلة التطوير</strong>المراحل من الفكرة → التصميم → الاختبار → التحسين</div>
+</div>
+<div class="check-item" role="listitem">
+<div aria-hidden="true" class="check-num">٥</div>
+<div class="check-text"><strong>النموذج الأولي</strong>صور واضحة للنموذج مع توضيح آلية اللعب خطوة بخطوة</div>
+</div>
+<div class="check-item" role="listitem">
+<div aria-hidden="true" class="check-num">٦</div>
+<div class="check-text"><strong>التغذية الراجعة والتحسينات</strong>ما قيله الزملاء · ما عُدِّل بناءً عليه · الدروس المستفادة</div>
+</div>
+</div>
+</section>
+<!-- ══════════ SECTION: TIPS ══════════ -->
+<section aria-labelledby="tips-title" class="section reveal" id="tips">
+<div class="section-head">
+<div aria-hidden="true" class="section-icon ic-gold">💡</div>
+<h2 class="section-title" id="tips-title">إرشادات تطوير المشروع</h2>
+</div>
+<div class="tips-grid" role="list">
+<div class="tip-card" role="listitem">
+<div aria-hidden="true" class="tip-icon">🎯</div>
+<div class="tip-body"><strong>ربط المحتوى بالمناهج</strong>تأكد أن أسئلة اللعبة مرتبطة بمنهج التاريخ المقرر وتُعزز تعلّم الطلاب.</div>
+</div>
+<div class="tip-card" role="listitem">
+<div aria-hidden="true" class="tip-icon">🧩</div>
+<div class="tip-body"><strong>التدرج في الصعوبة</strong>ابدأ بأسئلة سهلة ثم ارفع المستوى تدريجياً لإبقاء اللاعب متحمساً.</div>
+</div>
+<div class="tip-card" role="listitem">
+<div aria-hidden="true" class="tip-icon">👥</div>
+<div class="tip-body"><strong>التجربة مع الزملاء</strong>جرّب اللعبة مع طالبات من خارج الفريق واجمع آراءهم قبل التقديم النهائي.</div>
+</div>
+<div class="tip-card" role="listitem">
+<div aria-hidden="true" class="tip-icon">🎨</div>
+<div class="tip-body"><strong>الجانب البصري</strong>الألوان والصور التاريخية تجعل اللعبة أكثر جذباً وتعزز الانتباه والتذكر.</div>
+</div>
+<div class="tip-card" role="listitem">
+<div aria-hidden="true" class="tip-icon">📖</div>
+<div class="tip-body"><strong>التوثيق المستمر</strong>صوّر كل مرحلة من التطوير — الصور والملاحظات مهمة لعرض PowerPoint.</div>
+</div>
+<div class="tip-card" role="listitem">
+<div aria-hidden="true" class="tip-icon">⏰</div>
+<div class="tip-body"><strong>إدارة الوقت</strong>التزم بالجدول الأسبوعي وتجنب تراكم المهام في الأسبوع الأخير.</div>
+</div>
+</div>
+</section>
+<!-- ══════════ SECTION: PRIZES ══════════ -->
+<section aria-labelledby="prizes-title" class="section reveal" id="prizes">
+<div class="section-head"><div aria-hidden="true" class="section-icon ic-gold">📋</div><h2 class="section-title" id="prizes-title">مسار الاستعداد للتسليم</h2></div>
+<div class="card"><div class="checklist">
+<div class="check-item"><span class="badge badge-green">مجهز</span><div class="check-text"><strong>النموذج الإلكتروني</strong>اللعبة المطورة متاحة للتجربة على هذه الصفحة.</div></div>
+<div class="check-item"><span class="badge badge-green">مجهز</span><div class="check-text"><strong>وثيقة التصميم والعرض والفيديو</strong>وثيقة التصميم محدثة؛ العرض والفيديو يخضعان للمراجعة قبل التسليم.</div></div>
+<div class="check-item"><span class="badge badge-gold">متبقي</span><div class="check-text"><strong>مساهمات الطالبات وقياس الأثر</strong>توثيق المساهمات الفردية ونتائج التجربة الفعلية داخليًا.</div></div>
+<div class="check-item"><span class="badge badge-gold">متبقي</span><div class="check-text"><strong>التقييم الخارجي والاعتماد</strong>التأكد من الأهلية واستكمال التقييم واعتماد الإدارة قبل التقديم.</div></div></div>
+<div class="eligibility"><strong>تنبيه تنظيمي:</strong> الفئات المستهدفة المنشورة لدى أكاديمية سافي هي المرحلتان المتوسطة والثانوية؛ مشاركة المرحلة الابتدائية تحتاج تأكيدًا من الجهة المنظمة. لا تُعد هذه الصفحة إثباتًا للقبول الرسمي.</div>
+<div class="hero-ctas resource-links"><a class="btn btn-ghost" href="https://savvyacademy.sa/ar/مسابقة-سافي-التعلم-عبر-اللعب/" rel="noopener noreferrer" target="_blank">المصدر الرسمي للمسابقة ↗</a><a class="btn btn-ghost" href="https://playtolearnevaluator.pages.dev/" rel="noopener noreferrer" target="_blank">أداة تقييم وثيقة التصميم ↗</a></div></div>
+</section>
+<!-- ══════════ FOOTER ══════════ -->
+<footer class="footer reveal" role="contentinfo">
+<div class="footer-slogan">نتعلّم ونلعب ونبدع 🚀</div>
+<p class="footer-credits">
+    مشروع مدرسي للتعلّم عبر اللعب ٢٠٢٦ – ٢٠٢٧<br/>
+    فكرة لعبة: رحلة التاريخ الزمنية<br/>
+    المدرسة الابتدائية الثانية بالقاعدة الجوية<br/>
+    مديرة المدرسة: سميرة نشاء العصيمي | مشرفة المشروع: بركية الميموني | رائدة النشاط: أفراح الأسمري<br/>إدارة تعليم الطائف
+  </p>
+</footer>
+</div><!-- .page -->
+<script src="script.js?v=20261214b"></script>
+</body>
+</html>
