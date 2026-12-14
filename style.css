@@ -806,3 +806,22 @@ tbody tr:hover { background: rgba(168,85,247,0.04); }
   .stat-divider { display: none; }
   .stats-bar { gap: 20px; }
 }
+
+/* Integrated game and accessible responsive navigation */
+html { scroll-padding-top: 112px; }
+nav { background: var(--bg); }
+.nav-title,.hero h1 { background: none; color: var(--fg); -webkit-text-fill-color: currentColor; }
+.hero h1 { color: var(--accent); }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; }
+.mission-intro { display:flex; justify-content:space-between; gap:20px; align-items:center; margin-bottom:14px; }
+.mission-intro h3 { font-size: clamp(20px,3vw,27px); margin:8px 0; }
+.mission-intro p { color:var(--fg-muted); }
+.mission-metrics { display:flex; flex-wrap:wrap; gap:8px; flex-shrink:0; max-width:200px; }
+.mission-metrics span { border:1px solid var(--border); border-radius:10px; padding:5px 12px; font-weight:700; }
+.game-frame { display:block; width:100%; min-height:670px; border:1px solid var(--border); border-radius:20px; background:#101c30; }
+.muted-note { font-size:13px; color:var(--fg-muted); margin:12px 4px; }
+.eligibility { border:1px solid var(--border); border-inline-start:4px solid var(--gold); padding:16px; margin-top:18px; border-radius:10px; }
+.resource-links { justify-content:flex-start; margin-top:16px; }
+.reveal { opacity:1; transform:none; }
+@media(max-width:700px){ .nav-inner { height:auto; min-height:60px; flex-wrap:wrap; gap:8px; padding-block:8px; } .nav-links { display:flex; order:3; width:100%; overflow-x:auto; padding-bottom:4px; white-space:nowrap; } .nav-links a { display:block; padding:6px 10px; } nav{padding-inline:8px} .hero{padding-block:42px 24px} .mission-intro{flex-direction:column;align-items:flex-start} .mission-metrics{max-width:none} .game-frame{min-height:800px} .section{margin-top:42px} .card{padding:16px} .tl-item{grid-template-columns:65px 14px minmax(0,1fr);gap:0 8px} }
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
